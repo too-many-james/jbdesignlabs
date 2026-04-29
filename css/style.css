@@ -1,0 +1,630 @@
+/*================================*/
+/* TABLE OF CONTENTS              */
+/*  1. CSS Variables              */
+/*  2. Global Styling             */
+/*  3. Header and Navigation      */
+/*  4. Heading Styles             */
+/*  5. Wordmark Branding          */
+/*  6. Section Tear               */
+/*  7. Footer Section             */
+/*  8. Hero/Tag Line Section      */
+/*  9. CSS Carousel               */
+/* 10. About Me Section           */
+/* 11. Contact Form               */
+/* 12. Resume Hero Section        */
+/* 13. Resume Content Section     */
+/*================================*/
+
+/*===============*/
+/* CSS Variables */
+/*===============*/
+
+:root {
+--color-bg-primary: #EFEDE7;
+--color-bg-secondary: #786F52;
+--color-bg-dark: #0A0A0A;
+--color-accent-brand: #DA8E27;
+--color-accent-secondary: #A22C29;
+--color-text-primary: #0A0A0A;
+--color-text-secondary: #EFEDE7;
+--color-text-muted: #786F52;
+--font-default: "Ubuntu", sans-serif;
+--font-branding: "Sora", sans-serif;
+}
+
+/*================*/
+/* Global Styling */
+/*================*/
+
+body {
+    margin: 0;
+    padding: 0;
+    color: var(--color-text-primary);
+    font-family: var(--font-default);
+    font-size: 16px;
+    background-color: var(--color-bg-primary);
+}
+
+.accent {
+    color: var(--color-accent-brand);
+}
+
+/*=======================*/
+/* Header and Navigation */
+/*=======================*/
+
+header {
+    background-color: var(--color-bg-primary);
+    padding: 1rem 2rem;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+}
+
+.navbar-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-links a {
+    font-family: var(--font-branding);
+    color: var(--color-text-primary);
+    text-decoration: none;
+}
+
+.navbar-links a:hover .nav-first {
+    color: var(--color-accent-brand);
+}
+
+/*================*/
+/* Heading Styles */
+/*================*/
+h1 {
+    font-family: var(--font-branding);
+    font-size: 2rem;
+    font-weight: 300;
+    color: var(--color-text-primary);
+    text-align: center;
+}
+
+h2 {
+    font-family: var(--font-branding);
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--color-text-primary);
+    text-align: center;
+}
+
+h3 {
+    font-family: var(--font-branding);
+    font-size: 1.25rem;
+    font-weight: 300;
+    color: var(--color-text-primary);
+    text-align: center;
+} 
+
+h4 {
+    font-family: var(--font-branding);
+    font-size: 1.125rem;
+    font-weight: 300;
+    color: var(--color-text-primary);
+    text-align: center;
+}
+
+h5 {
+    font-family: var(--font-branding);
+    font-size: 1rem;
+    font-weight: 300;
+    color: var(--color-text-primary);
+    text-align: center;
+}
+
+h6 {
+    font-family: var(--font-branding);
+    font-size: 0.875rem;
+    font-weight: 300;
+    color: var(--color-text-primary);
+    text-align: center;
+}
+
+/* Heading Styles - Inverse Dark Background */
+h1.inverse,
+h2.inverse,
+h3.inverse,
+h4.inverse,
+h5.inverse,
+h6.inverse {
+    color: var(--color-text-secondary)
+}
+
+p.inverse {
+    color: var(--color-text-secondary)
+}
+
+/*===================*/
+/* Wordmark Branding */
+/*===================*/
+.wordmark {
+    font-family: var(--font-branding);
+    font-size: 2rem;
+    font-weight: 300; /* Lighter weight to match Sora Light from mock up */
+    color: var(--color-text-primary);
+}
+
+.wordmark-j {
+    color: var(--color-text-primary);
+    letter-spacing: -0.2em; /* Negative spacing to remove the gap between the J and B to match brand lockup */
+}
+
+.wordmark-b {
+    color: var(--color-accent-brand);
+}
+
+/*==============*/
+/* Section Tear */
+/*==============*/
+
+.resume-hero::after,
+.hero::after {
+    content: "";
+    position: absolute;
+    bottom: -80px;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-image: url("../imgs/ui/tear.png");
+    background-size: cover;
+    background-repeat: no-repeat;  
+    z-index: 2;
+}
+
+/*================*/
+/* Footer Section */
+/*================*/
+
+footer {
+    background-color: var(--color-bg-dark);
+    padding: 2rem;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+}
+
+.footer-brand .wordmark {
+    font-size: 1.25rem;
+}
+
+.footer-wordmark {
+    color: var(--color-text-secondary);
+}
+
+.footer-j {
+    color: var(--color-text-secondary);
+    letter-spacing: -0.2em;
+}
+
+.footer-copy {
+    color: var(--color-text-secondary);
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+.footer-contact {
+    display: block;
+    color: var(--color-text-secondary);
+    font-size: 0.875rem;
+    text-align: right;
+    font-style: normal;
+}
+
+.footer-contact a {
+    color: var(--color-accent-brand);
+    text-decoration: none;
+}
+
+.footer-contact a:hover {
+    opacity: .8;
+}
+
+/*=======================*/
+/* Hero/Tag line section */
+/*=======================*/
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    align-items: center;
+    justify-items: center;
+    padding: 2rem;
+    position: relative; /*Required for the tear element position*/
+}
+
+.tagline {
+    font-family: var(--font-branding);
+    font-size: 3rem;
+    font-weight: 300;
+    line-height: 1.4;
+    padding: 1rem 1rem 1rem 3rem;
+}
+
+/*======================================================================*/
+/*                             CSS Carousel                             */
+/* Tutorioal found at https://www.youtube.com/watch?v=McPdzhLRzCg&t=95s */
+/*======================================================================*/
+ 
+.slider-wrapper {
+    position: relative;
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+.slider {
+    display: flex;
+    aspect-ratio: 2 / 1;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    border-radius: .5rem;
+    scrollbar-width: none; /*Hides the scrollbar for modern browsers */
+}
+
+/* Hides scrollbar for older Chrome and Safari browsers */
+.slider::-webkit-scrollbar {
+    display: none;
+}
+
+.slider img {
+    flex: 1 0 100%;
+    scroll-snap-align: start;
+    object-fit: cover;
+}
+
+.slider-nav {
+    display: flex;
+    column-gap: 1rem;
+    position: absolute;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translatex(-50%);
+    z-index: 1;
+}
+
+.slider-nav a {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: var(--color-bg-primary);
+    opacity: 0.75;
+    transition: opacity ease 250ms;
+}
+
+.slider-nav a:hover {
+    background-color: var(--color-accent-brand);
+    opacity: 1;
+}
+
+/*==================*/
+/* About Me Section */
+/*==================*/
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    padding: 2rem;
+    background-color: var(--color-bg-secondary);
+}
+
+.about-images {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    padding: 4rem 1rem 1rem 1rem;
+}
+
+.about-images img {
+    border-radius: 2%;
+    max-width: 300px; 
+    width: 100%;
+}
+
+.about-content {
+    padding: 2rem;
+} 
+
+.about-content h1,
+.about-content h2 {
+    text-align: left;
+}
+
+figcaption {
+    font-size: 0.875rem;
+    font-style: italic;
+}
+
+figcaption.inverse {
+    color: var(--color-text-secondary);
+}
+
+/*==============*/
+/* Contact Form */
+/*==============*/
+
+.contact-wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+.contact-wrapper h1 {
+    text-align: left;
+    margin-bottom: 0.5rem;
+}
+
+.contact-wrapper p {
+    color: var(--color-text-muted);
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+label {
+    font-family: var(--font-branding);
+    font-size: 0.875rem;
+    font-weight: 300;
+    color: var(--color-text-muted);
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+input,
+textarea {
+    font-family: var(--font-default);
+    font-size: 1rem;
+    color: var(--color-text-primary);
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid var(--color-text-muted);
+    padding: 0.5rem 0;
+    outline: none;
+    transition: border-color 250ms ease;
+}
+
+input:focus,
+textarea:focus {
+    border-bottom:1px solid var(--color-accent-brand);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--color-text-muted);
+    opacity: 0.5;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-submit {
+    display: inline-block;
+    font-family: var(--font-branding);
+    font-size: 1rem;
+    font-weight: 300;
+    color: var(--color-text-secondary);
+    background-color: var(--color-bg-dark);
+    border: none;
+    padding: 0.75rem 2rem;
+    cursor: pointer;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: background-color 250ms ease;
+    margin-top: 1rem;
+}
+
+.form-submit:hover {
+    background-color: var(--color-accent-brand);
+}
+
+.project-note {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    border-left: 2px solid var(--color-accent-brand);
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+}
+
+/*=====================*/
+/* Resume Hero Section */
+/*=====================*/
+
+.resume-hero {
+    padding: 3rem 2rem;
+    display: flex;
+    justify-content: center;
+    position: relative; /*Required for the tear element position*/
+}
+
+.resume-profile {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    max-width: 750px;
+    width: 100%;
+}
+
+.resume-profile img {
+    width: 175px;
+    height: 175px;
+    object-fit: cover;
+}
+
+.resume-identity h1 {
+    font-family: var(--font-branding);
+    font-weight: 300;
+    font-size: 2.5rem;
+    text-align: left;
+    margin: 0 0 0.5rem 0;
+}
+
+.resume-tagline {
+    font-family: var(--font-branding);
+    font-weight: 300;
+    font-size: 1.25rem;
+    color: var(--color-text-primary);
+    margin: 0 0 0.5rem 0;
+}
+
+/*========================*/
+/* Resume Content Section */
+/*========================*/
+
+.resume-content {
+    background-color: var(--color-bg-secondary);
+    padding: 4rem 2rem 2rem 2rem;
+}
+
+.resume-columns {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.resume-left {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.resume-right {
+    display: flex;
+    flex-direction: column;
+}
+
+.resume-section {
+    margin-bottom: 1.5rem;
+}
+
+.resume-content h2 {
+    text-align: left;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--color-accent-brand);
+    padding-bottom: 0.5rem;
+}
+
+.resume-content h3 {
+    text-align: left;
+    margin-bottom: 0.25rem;
+}
+
+.employment-block {
+    margin-bottom: 1.5rem;
+}
+
+.employment-dates {
+    font-size: 0.875rem;
+    color: var(--color-accent-brand);
+    margin: 0 0 0.5rem 0;
+}
+
+.list-skills,
+.list-cert,
+.list-awards {
+    padding-left: 1.25rem;
+    margin: 0;
+}
+
+.list-skills li,
+.list-cert li,
+.list-awards li {
+    color: var(--color-text-secondary);
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.section-divider {
+    border: none;
+    border-top: 1px solid var(--color-accent-brand);
+    margin: 2rem 0;
+    opacity: 0.4;
+}
+
+/* Coursework Toggle */
+.coursework-toggle {
+    margin-top: 1rem;
+}
+
+.coursework-toggle summary {
+    cursor: pointer;
+    color: var(--color-accent-brand);
+    font-family: var(--font-branding);
+    font-size: 0.875rem;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+    list-style: none;
+}
+
+.coursework-toggle summary:hover {
+    opacity: 0.8;
+}
+
+.coursework-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 0.8rem;
+}
+
+.coursework-table th {
+    color: var(--color-accent-brand);
+    font-family: var(--font-branding);
+    font-weight: 300;
+    text-align: left;
+    padding: 0.5rem;
+    border-bottom: 1px solid var(--color-text-muted);
+}
+
+.coursework-table td {
+    color: var(--color-text-secondary);
+    padding: 0.5rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.table-group {
+    color: var(--color-accent-brand);
+    font-family: var(--font-branding);
+    font-weight: 300;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding-top: 1rem;
+}

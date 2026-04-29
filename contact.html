@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="JB Design Labs Professional Portfolio as developed for CMST 385 Project 4">
+        <meta name="author" content="James Bunch">
+        <title> JB Design Labs - Contact</title>
+
+        <!--Downloading Google Fonts w/ Performance Optimization-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&family=Ubuntu:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div id="wrapper">
+            <header>
+                
+            <!-- Branding and Navigation-->
+            <nav class="navbar">
+                <div class="navbar-brand">
+                    <img src="imgs/branding/LogoOnyx64.png" alt="JB Design Labs mark">
+                    <div class="wordmark">
+                        <span class="wordmark-j">J</span><span class="wordmark-b">B</span> DESIGN LABS
+                    </div>
+                </div>
+                <ul class="navbar-links">
+                    <li><a href="index.html"><span class="nav-first">H</span>ome</a></li>
+                    <li><a href="resume.html"><span class="nav-first">R</span>esume</a></li>
+                    <li><a href="projects.html"><span class="nav-first">P</span>rojects</a></li>
+                    <li><a href="contact.html"><span class="nav-first">C</span>ontact</a></li>   
+                </ul>
+            </nav>
+            
+            </header>
+            <main>
+                <div class="contact-wrapper">
+                    <h1>Let's Collaborate</h1>
+                    <p>Whether you have a project in mind, a question about my work, or just want to start a conversation, I would love to hear from you. Fill out the form below and I will get back to you as soon as possible.</p>
+                    <p class="project-note"><em>Note: This form is currently configured using a mailto link which requires a default email client to be configured on your device. A fully functional contact form is planned for a future update.</em></p>
+                    <form action="mailto:james@jbdesignlabs.com" method="post" enctype="text/plain">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="text" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Your Message Here" required></textarea>
+                        </div>
+                        <button class="form-submit" type="submit">Send Message</button>
+                    </form>
+                </div>
+            </main>
+            <footer>
+                <div class="footer-inner">
+                    <div class="footer-brand">
+                        <img src="imgs/branding/LogoWhite50.png" alt="JB Design Labs">
+                        <div class="wordmark footer-wordmark">
+                            <span class="wordmark-j footer-j">J</span><span class="wordmark-b">B</span> DESIGN LABS
+                        </div>
+                    </div>
+                    <div class="footer-copy">
+                        <p>&copy; 2025 JB Design Labs. All Rights Reserved.</p>
+                    </div>
+                    <address class="footer-contact">
+                        JB Design Labs<br>
+                        City, State, Zip<br>
+                        ###-###-####<br>
+                        <a href="mailto:james@jbdesignlabs.com?subject=Portfolio%20Inquiry%20-%20JB%20Design%20Labs">james@jbdesignlabs.com</a>
+                    </address>
+                </div>   
+            </footer>
+        </div>
+    </body>
+</html>
